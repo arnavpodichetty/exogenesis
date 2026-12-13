@@ -29,13 +29,6 @@ Blackout
 5 ! = 120
 ```
 
-## Run it locally
-
-```sh
-npm install
-npm run dev
-```
-
 Documentation is in [docs/](docs/) and example programs are in [examples/](examples/).
 
 ---
