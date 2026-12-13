@@ -1,0 +1,4 @@
+First number (or q to quit): Operation (+ - * / ^): Second number: = 42
+First number (or q to quit): Operation (+ - * / ^): Second number: Error: The Void: Division by zero.
+First number (or q to quit): Operation (+ - * / ^): Second number: Error: Unknown operation: %
+First number (or q to quit): Goodbye!

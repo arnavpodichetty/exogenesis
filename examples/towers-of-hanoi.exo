@@ -1,0 +1,15 @@
+The Small Print Towers of Hanoi: move a stack of discs, one at a time, never larger on smaller.
+New Born moves Follow Me 0
+
+Algorithm hanoi(discs, from, to, spare)
+    Resistance discs Compliance 0
+        Survival
+    Take a Bow
+    hanoi(discs Shrinking Universe 1, from, spare, to)
+    Showbiz "Move disc", discs, "from", from, "to", to
+    Uprising moves
+    hanoi(discs Shrinking Universe 1, spare, to, from)
+Take a Bow
+
+hanoi(3, "A", "C", "B")
+Showbiz "Total moves:", moves

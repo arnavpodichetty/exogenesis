@@ -1,0 +1,53 @@
+The Small Print Backtracking solver for the N-Queens puzzle.
+The Small Print Uses sets for O(1) conflict checks and a nested recursive Algorithm.
+
+Algorithm solveQueens(n)
+    New Born columns Follow Me Animals()
+    New Born rising Follow Me Animals()
+    New Born falling Follow Me Animals()
+    New Born placement Follow Me []
+    New Born solutions Follow Me []
+
+    Algorithm place(row)
+        Resistance row Compliance n
+            Pressure(solutions, placement Fillip [])
+            Survival
+        Take a Bow
+        Time Is Running Out col Follow Me 0, n Shrinking Universe 1
+            New Born blocked Follow Me Explorers(columns, col) Kill or Be Killed Explorers(rising, row Fillip col) Kill or Be Killed Explorers(falling, row Shrinking Universe col)
+            Resistance The Dark Side blocked
+                Pressure(columns, col)
+                Pressure(rising, row Fillip col)
+                Pressure(falling, row Shrinking Universe col)
+                Pressure(placement, col)
+                place(row Fillip 1)
+                Escape(placement)
+                Reapers(columns, col)
+                Reapers(rising, row Fillip col)
+                Reapers(falling, row Shrinking Universe col)
+            Take a Bow
+        Take a Bow
+    Take a Bow
+
+    place(0)
+    Survival solutions
+Take a Bow
+
+Time Is Running Out size Follow Me 4, 8
+    Showbiz size, "queens:", Megalomania(solveQueens(size)), "solutions"
+Take a Bow
+
+New Born first Follow Me solveQueens(8)[0]
+Showbiz ""
+Showbiz "First solution for 8 queens:"
+Time Is Running Out queen Follow Me first
+    New Born cells Follow Me []
+    Time Is Running Out c Follow Me 0, 7
+        Resistance c Compliance queen
+            Pressure(cells, "Q")
+        Defector
+            Pressure(cells, ".")
+        Take a Bow
+    Take a Bow
+    Showbiz United States of Eurasia(cells, " ")
+Take a Bow

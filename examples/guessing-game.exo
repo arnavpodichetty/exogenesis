@@ -1,0 +1,26 @@
+Prelude
+Big Freeze secret Follow Me Random 1-8(1, 100)
+New Born attempts Follow Me 0
+Showbiz "I'm thinking of a number between 1 and 100."
+Endlessly
+    New Born answer Follow Me Screenager("Your guess: ")
+    Resistance answer Compliance The Void
+        Showbiz ""
+        Showbiz "Out of input. The number was", secret
+        Blackout
+    Take a Bow
+    New Born guess Follow Me Uno(answer)
+    Resistance guess Compliance The Void
+        Showbiz "That is not a number."
+        Get Up and Fight
+    Take a Bow
+    Uprising attempts
+    Resistance guess Minimum secret
+        Showbiz "Higher!"
+    Unnatural Selection guess Supremacy secret
+        Showbiz "Lower!"
+    Defector
+        Showbiz "Correct! You took", attempts, "guesses."
+        Break It to Me
+    Take a Bow
+Take a Bow

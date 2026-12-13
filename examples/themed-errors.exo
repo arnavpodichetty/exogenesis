@@ -1,0 +1,36 @@
+The Small Print Each attempt deliberately triggers a different themed error and catches it.
+Algorithm attempt(label, action)
+    Save Me
+        action()
+        Showbiz label, "-> no error"
+    Mercy problem
+        Showbiz label, "->", problem
+    Take a Bow
+Take a Bow
+
+attempt("Undefined variable", Algorithm()
+    Showbiz ghost
+Take a Bow)
+attempt("Division by zero", Algorithm()
+    Showbiz 1 Micro Cuts 0
+Take a Bow)
+attempt("Index out of range", Algorithm()
+    Showbiz [1, 2, 3][7]
+Take a Bow)
+attempt("Constant reassignment", Algorithm()
+    Big Freeze speed Follow Me 299792458
+    speed Follow Me 0
+Take a Bow)
+attempt("Type mismatch", Algorithm()
+    Showbiz "Muse" Fillip 1999
+Take a Bow)
+attempt("Failed assertion", Algorithm()
+    Panic Station(1 Compliance 2, "maths still works")
+Take a Bow)
+attempt("Custom exception", Algorithm()
+    Apocalypse Please "The Uprising has begun"
+Take a Bow)
+Showbiz "All errors were handled."
+Showbiz ""
+Showbiz "This last one is not caught:"
+Apocalypse Please "We are out of time"

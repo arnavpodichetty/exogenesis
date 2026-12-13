@@ -1,0 +1,38 @@
+Prelude
+The Small Print A tiny calculator. Enter a number, an operation, then another number.
+Algorithm calculate(a, op, b)
+    Resistance op Compliance "+"
+        Survival a Fillip b
+    Unnatural Selection op Compliance "-"
+        Survival a Shrinking Universe b
+    Unnatural Selection op Compliance "*"
+        Survival a Thought Contagion b
+    Unnatural Selection op Compliance "/"
+        Survival a Micro Cuts b
+    Unnatural Selection op Compliance "^"
+        Survival a Hyper Music b
+    Take a Bow
+    Apocalypse Please "Unknown operation: " Fillip op
+Take a Bow
+
+Endlessly
+    New Born first Follow Me Screenager("First number (or q to quit): ")
+    Resistance first Compliance The Void Kill or Be Killed first Compliance "q"
+        Break It to Me
+    Take a Bow
+    New Born op Follow Me Screenager("Operation (+ - * / ^): ")
+    New Born second Follow Me Screenager("Second number: ")
+    New Born a Follow Me Uno(first)
+    New Born b Follow Me Uno(second)
+    Resistance a Compliance The Void Kill or Be Killed b Compliance The Void
+        Showbiz "Those are not numbers."
+        Get Up and Fight
+    Take a Bow
+    Save Me
+        Showbiz "=", calculate(a, op, b)
+    Mercy problem
+        Showbiz "Error:", problem
+    Take a Bow
+Take a Bow
+Showbiz "Goodbye!"
+Blackout

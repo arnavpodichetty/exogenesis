@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Typecheck, lint, test, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build core and CLI
+        run: npm run build:core && npm run build -w @exogenesis/cli
+      - run: npm run typecheck
+      - run: npm run lint
+      - name: Unit and integration tests (Survival)
+        run: npm test
+      - name: CLI smoke test
+        run: |
+          node packages/cli/dist/main.js run examples/hello-world.exo
+          node packages/cli/dist/main.js check examples/n-queens.exo
+      - name: Production build (Simulation Theory)
+        run: npm run build -w @exogenesis/playground
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+        working-directory: apps/playground
+      - name: Browser tests
+        run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: apps/playground/test-results
+          retention-days: 7

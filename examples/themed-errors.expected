@@ -1,0 +1,10 @@
+Undefined variable -> Citizen Erased: Variable 'ghost' has not been declared.
+Division by zero -> The Void: Division by zero.
+Index out of range -> Space Debris: Index 7 is outside the array (valid positions are 0 to 2).
+Constant reassignment -> Won't Stand Down: 'speed' is a Big Freeze constant and cannot be reassigned.
+Type mismatch -> Apocalypse Please: Fillip cannot combine a string and a number.
+Failed assertion -> Panic Station: Assertion failed: maths still works
+Custom exception -> The Uprising has begun
+All errors were handled.
+
+This last one is not caught:

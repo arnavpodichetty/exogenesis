@@ -1,0 +1,18 @@
+The Small Print Dictionaries (Map of the Problematique) and sets (Animals).
+New Born born Follow Me Map of the Problematique("Matt", 1978, "Dom", 1977)
+born["Chris"] Follow Me 1978
+Showbiz born
+Showbiz born["Dom"]
+Showbiz Megalomania(born)
+Time Is Running Out name Follow Me born
+    Showbiz name, "was born in", born[name]
+Take a Bow
+Showbiz Explorers(born, "Matt")
+Reapers(born, "Matt")
+Showbiz Explorers(born, "Matt")
+
+New Born years Follow Me Animals(1978, 1977, 1978)
+Showbiz years
+Showbiz Megalomania(years)
+Pressure(years, 2026)
+Showbiz Explorers(years, 2026)

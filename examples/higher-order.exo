@@ -1,0 +1,39 @@
+Algorithm double(x)
+    Survival x Thought Contagion 2
+Take a Bow
+
+Algorithm isEven(x)
+    Survival x Space Debris 2 Compliance 0
+Take a Bow
+
+Algorithm compose(f, g)
+    Survival Algorithm(x)
+        Survival f(g(x))
+    Take a Bow
+Take a Bow
+
+New Born numbers Follow Me [1, 2, 3, 4, 5, 6]
+Showbiz Map of Your Head(numbers, double)
+Showbiz Hate This & I'll Love You(numbers, isEven)
+Showbiz Map of Your Head(numbers, Something Human)
+
+New Born quadruple Follow Me compose(double, double)
+Showbiz quadruple(5)
+
+The Small Print a hand-written reduce
+Algorithm reduce(items, fn, initial)
+    New Born acc Follow Me initial
+    Time Is Running Out item Follow Me items
+        acc Follow Me fn(acc, item)
+    Take a Bow
+    Survival acc
+Take a Bow
+
+Showbiz reduce(numbers, Algorithm(a, b)
+    Survival a Fillip b
+Take a Bow, 0)
+
+The Small Print sort by length with a comparator (the sort is stable)
+Showbiz Origin of Symmetry(["Uprising", "Hysteria", "Bliss"], Algorithm(a, b)
+    Survival Megalomania(a) Shrinking Universe Megalomania(b)
+Take a Bow)

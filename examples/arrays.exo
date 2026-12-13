@@ -1,0 +1,23 @@
+New Born band Follow Me Drones("Matt", "Chris")
+Pressure(band, "Dom")
+Showbiz band
+Showbiz "Members:", Megalomania(band)
+Showbiz "First:", band[0]
+band[1] Follow Me "Christopher"
+Showbiz band
+New Born last Follow Me Escape(band)
+Showbiz "Escaped:", last
+Showbiz band
+Reapers(band, 0)
+Showbiz band
+
+New Born albums Follow Me ["Showbiz", "Origin of Symmetry", "Absolution"]
+Showbiz Explorers(albums, "Absolution")
+Showbiz Explorers(albums, "Drones")
+Showbiz Origin of Symmetry([5, 3, 9, 1])
+Showbiz United States of Eurasia(albums, " -> ")
+Showbiz Unravelling("a-b-c", "-")
+Showbiz [1, 2] Fillip [3]
+
+New Born grid Follow Me [[1, 2], [3, 4]]
+Showbiz grid[1][0]

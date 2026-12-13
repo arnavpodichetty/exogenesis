@@ -1,0 +1,17 @@
+{
+  "name": "@exogenesis/cli",
+  "version": "1.0.0",
+  "description": "The `exo` command: run, check and explore Exogenesis programs (REPL: Screenager).",
+  "type": "module",
+  "bin": {
+    "exo": "./dist/main.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/main.js', 0o755)\""
+  },
+  "dependencies": {
+    "@exogenesis/core": "1.0.0"
+  },
+  "license": "MIT"
+}

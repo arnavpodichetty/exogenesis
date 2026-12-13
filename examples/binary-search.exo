@@ -1,0 +1,26 @@
+The Small Print Binary search over a sorted array. Returns the index or The Void.
+Algorithm binarySearch(items, target)
+    New Born low Follow Me 0
+    New Born high Follow Me Megalomania(items) Shrinking Universe 1
+    Hysteria The Dark Side low Supremacy high
+        New Born mid Follow Me Dig Down((low Fillip high) Micro Cuts 2)
+        Resistance items[mid] Compliance target
+            Survival mid
+        Unnatural Selection items[mid] Minimum target
+            low Follow Me mid Fillip 1
+        Defector
+            high Follow Me mid Shrinking Universe 1
+        Take a Bow
+    Take a Bow
+    Survival The Void
+Take a Bow
+
+Big Freeze sorted Follow Me [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]
+Time Is Running Out target Follow Me [7, 29, 4]
+    New Born at Follow Me binarySearch(sorted, target)
+    Resistance at Compliance The Void
+        Showbiz target, "is not in the list"
+    Defector
+        Showbiz target, "found at index", at
+    Take a Bow
+Take a Bow

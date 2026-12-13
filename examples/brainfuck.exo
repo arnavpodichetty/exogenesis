@@ -1,0 +1,68 @@
+The Small Print A Brainfuck interpreter written in Exogenesis.
+The Small Print Brainfuck is Turing-complete, so a language that can run it is too.
+
+Big Freeze ascii Follow Me " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
+
+Algorithm character(code)
+    Resistance code Compliance 10
+        Survival "\n"
+    Take a Bow
+    Resistance code Minimum 32 Kill or Be Killed code Supremacy 126
+        Survival "?"
+    Take a Bow
+    Survival ascii[code Shrinking Universe 32]
+Take a Bow
+
+Algorithm brainfuck(code)
+    New Born program Follow Me Unravelling(code)
+    New Born tape Follow Me []
+    Time Is Running Out cell Follow Me 1, 300
+        Pressure(tape, 0)
+    Take a Bow
+
+    The Small Print Match brackets up front so jumps are instant.
+    New Born jumps Follow Me Map of the Problematique()
+    New Born open Follow Me []
+    Time Is Running Out at Follow Me 0, Megalomania(program) Shrinking Universe 1
+        Resistance program[at] Compliance "["
+            Pressure(open, at)
+        Unnatural Selection program[at] Compliance "]"
+            Resistance Megalomania(open) Compliance 0
+                Apocalypse Please "Unmatched ] at position " Fillip Something Human(at)
+            Take a Bow
+            New Born start Follow Me Escape(open)
+            jumps[start] Follow Me at
+            jumps[at] Follow Me start
+        Take a Bow
+    Take a Bow
+    Resistance Megalomania(open) Supremacy 0
+        Apocalypse Please "Unmatched ["
+    Take a Bow
+
+    New Born pointer Follow Me 0
+    New Born pc Follow Me 0
+    New Born output Follow Me ""
+    Hysteria pc Minimum Megalomania(program)
+        New Born op Follow Me program[pc]
+        Resistance op Compliance ">"
+            Uprising pointer
+        Unnatural Selection op Compliance "<"
+            Falling Down pointer
+        Unnatural Selection op Compliance "+"
+            tape[pointer] Follow Me (tape[pointer] Fillip 1) Space Debris 256
+        Unnatural Selection op Compliance "-"
+            tape[pointer] Follow Me (tape[pointer] Shrinking Universe 1) Space Debris 256
+        Unnatural Selection op Compliance "."
+            output Follow Me output Fillip character(tape[pointer])
+        Unnatural Selection op Compliance "[" Be With You tape[pointer] Compliance 0
+            pc Follow Me jumps[pc]
+        Unnatural Selection op Compliance "]" Be With You tape[pointer] Revolt 0
+            pc Follow Me jumps[pc]
+        Take a Bow
+        Uprising pc
+    Take a Bow
+    Survival output
+Take a Bow
+
+Big Freeze hello Follow Me "++++++++[>++++[>++>+++>+++>+<<<<-]>+>+>->>+[<]<-]>>.>---.+++++++..+++.>>.<-.<.+++.------.--------.>>+.>++."
+Showbiz brainfuck(hello)
